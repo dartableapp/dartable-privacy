@@ -134,38 +134,59 @@ Where usage analytics are enabled, limited information about engagement with Coa
 
 ## 8. Feedback, Support and Bug Reports
 
-Users may voluntarily contact Dartable support or submit bug reports.
+Users may voluntarily contact Dartable support or submit bug reports directly through the application.
 
-Dartable prepares these messages using the user's chosen email application.
+Direct bug reports may include:
 
-Bug reports may include:
-
-- Information entered by the user.
+- The affected application feature.
+- A description of the issue.
+- Expected behaviour.
+- Frequency of the issue.
 - Device manufacturer and model.
 - Android version.
 - Dartable application version.
-- Date and time.
-- Screenshots voluntarily attached by the user.
+- Submission date and time.
+- Screenshots voluntarily selected by the user.
 
-Users can review and edit messages before sending them.
+Users can review their report before submitting it. Screenshots are never captured automatically.
 
-Nothing is emailed to support unless the user chooses to send it.
+Direct reports are transmitted using encrypted connections and stored using Google Firebase and Google Cloud infrastructure. Access is restricted to authorised administrators for investigation, support and application improvement.
 
-The user's email address and submitted information will be used to respond to enquiries, investigate reported issues and provide support.
+Manual bug reports and their attachments are configured to expire after 180 days. Automatic deletion may take additional time to complete. Reports may also be deleted earlier.
 
-Email messages are also processed by the user's chosen email provider under its own privacy terms.
+Manual bug reporting is available independently of analytics and automatic diagnostic consent.
 
-Users should avoid including passwords or other unnecessary sensitive information in support messages.
+Users may alternatively submit reports through their chosen email application. Their email address and submitted information will be visible to the support recipient.
 
-## 9. Optional Diagnostics
+Users should avoid including passwords, financial information, personal photographs or other unnecessary sensitive information in reports and screenshots.
 
-Diagnostic reporting is a separate privacy preference from usage analytics and is disabled by default.
+## 9. Optional Automatic Diagnostics
 
-Automatic remote diagnostic reporting is not currently implemented.
+Dartable provides optional automatic diagnostic reporting to help identify application crashes and technical errors.
 
-User-initiated bug reports and support emails remain available independently of this preference.
+Automatic diagnostics are disabled by default and require separate consent from usage analytics.
 
-This policy will be updated before additional remote diagnostic reporting functionality is introduced.
+When enabled, diagnostic reports may include:
+
+- Application version.
+- Android version.
+- Device manufacturer and model.
+- Exception type.
+- Sanitised technical stack traces.
+- Date and time of the error.
+- Technical identifiers used to group recurring errors.
+
+Diagnostic reports do not intentionally include player names, individual scores, performance statistics, Coach assessments, purchase tokens, passwords, exception messages or screenshots.
+
+Diagnostic reports may be temporarily stored on the device until they can be transmitted securely to Dartable's diagnostic service.
+
+Stored server-side diagnostic reports are configured to expire after 90 days. Automatic deletion may take additional time to complete.
+
+Users can withdraw diagnostic consent at any time through Settings → Privacy & Data.
+
+Withdrawing consent stops further automatic diagnostic collection and new submissions and removes unsent diagnostic reports from the device. Reports already received remain subject to the applicable retention policy and data protection rights. Requests already in transit may still complete.
+
+Diagnostic information is used to investigate technical problems and improve application reliability. It is not used for advertising or individual player profiling.
 
 ## 10. Device Permissions
 
